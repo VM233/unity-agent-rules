@@ -1,5 +1,9 @@
 # Changelog
 
+## [5.36.0] - 2026-11-29
+
+- Require causal evidence before changing production concurrency or scheduling. Trace resource ownership, eligibility at the same instant, downstream capacity and the remaining critical path. Document progress assumptions and distinguish a bounded guarantee from a measured sample.
+
 ## [5.35.0] - 2026-11-12
 
 - Consolidate reusable UI creation, native-control authoring, localization,
